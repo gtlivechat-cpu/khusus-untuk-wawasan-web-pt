@@ -1,0 +1,506 @@
+{
+  "id": "cara-edit-foto-produk-di-hp",
+  "publishedAt": "2026-12-26",
+  "languages": {
+    "id": {
+      "title": "Cara mengedit foto produk di HP agar warna dan bentuknya akurat",
+      "category": "Fotografi produk",
+      "summary": "Pelajari cara memotong foto, mengatur cahaya, memeriksa warna, dan mengekspor JPEG di ponsel lewat contoh satu cangkir untuk tiga ukuran katalog.",
+      "sections": [
+        {
+          "heading": "Ketika cangkir putih kehilangan pegangannya",
+          "paragraphs": [
+            "Ada dua foto cangkir yang sama. Di layar penuh, foto pertama tampak cerah dengan latar nyaris putih. Begitu masuk ke kartu produk berukuran kecil, bagian luar pegangan menyatu dengan latar. Pada foto kedua, sisi kanan cangkir sedikit lebih gelap. Garis lengkung pegangannya masih terlihat, begitu juga jarak antara pegangan dan badan cangkir. Jika pembeli ingin tahu bagaimana bentuk cangkir itu saat diangkat, foto kedua memberi jawaban yang lebih jelas.",
+            "Gunakan contoh ini untuk menentukan tujuan penyuntingan. Bayangkan Anda perlu menyiapkan gambar utama berbentuk persegi, foto tegak untuk cerita proses pembuatan, dan potongan dekat yang memperlihatkan tekstur glasir. Ketiganya bisa berasal dari satu foto jika detailnya mencukupi. Tiap gambar punya tugas sendiri. Gambar utama memperlihatkan bentuk utuh, gambar tegak memberi ruang untuk konteks, sedangkan gambar detail membantu orang memeriksa permukaan.",
+            "Sebelum menggeser pengaturan apa pun, tulis satu pertanyaan untuk tiap gambar. Apakah pegangannya cukup lebar untuk terlihat jelas? Di mana batas antara bagian mengilap dan bagian tanpa glasir? Apakah warna di bibir cangkir sama dengan warna di bagian bawah? Pertanyaan itu memberi Anda cara yang konkret untuk menilai kapan sebuah edit sudah selesai."
+          ]
+        },
+        {
+          "heading": "Menilai foto asli sebelum mulai menyunting",
+          "paragraphs": [
+            "Buka berkas kamera yang paling dekat dengan hasil pemotretan awal. Jika tersedia beberapa salinan, lihat dimensi piksel dan periksa detail yang sama pada tiap salinan. Berkas yang dikirim lewat percakapan mungkin sudah diperkecil. Gambar yang tampak lebih tajam saat memenuhi layar kecil belum tentu menyimpan garis halus yang Anda butuhkan untuk potongan dekat. Periksa relief pada keramik atau tulisan di alas cangkir dengan memperbesar bagian itu.",
+            "Buat salinan kerja dan pertahankan satu berkas asli yang tidak disentuh. Di beberapa aplikasi, perubahan dapat dibatalkan selama riwayat edit masih tersedia. Kemampuan itu bergantung pada aplikasi dan cara menyimpan. Salinan terpisah tetap berguna saat Anda ingin mencoba komposisi kedua tanpa mengandalkan riwayat pada satu perangkat. Pastikan Anda dapat membuka kembali berkas asli sebelum melanjutkan.",
+            "Cari tiga masalah yang lebih mudah diselesaikan saat memotret. Fokus mungkin jatuh pada kain di belakang cangkir. Pantulan jendela bisa menutupi motif. Sebagian pegangan mungkin sudah terpotong di tepi foto. Jika salah satunya menghilangkan informasi utama, ambil ulang gambar dengan mengubah satu kondisi saja. Misalnya, putar cangkir sedikit sampai pantulan bergeser dari motif, lalu cek apakah bentuk pegangan masih terbaca dari sudut baru."
+          ]
+        },
+        {
+          "heading": "Meluruskan foto tanpa mengubah proporsi",
+          "paragraphs": [
+            "Pilih acuan yang memang lurus di tempat pemotretan. Tepi depan rak yang datar dapat membantu menilai kemiringan kamera jika Anda menghadap rak dari depan. Garis meja yang menjauh ke belakang memang tampak menyempit karena perspektif. Memaksa kedua tepi meja menjadi sejajar dapat membuat mulut cangkir tampak terlalu lebar. Gunakan kisi pada alat potong untuk melihat apa yang berubah saat gambar diputar sedikit.",
+            "Bandingkan lebar bagian atas, tinggi badan, dan bentuk lubang pegangan sebelum dan sesudah koreksi. Cangkir berbentuk lingkaran akan tampak memiliki bibir elips saat dilihat dari atas dengan sudut miring. Mengubah elips itu menjadi lingkaran sempurna dapat memberi kesan keliru tentang sudut pengambilan gambar. Untuk foto katalog yang membutuhkan bentuk dari atas, ambil satu foto tambahan dengan kamera tepat di atas objek.",
+            "Koreksi perspektif dapat memangkas bagian tepi. Selesaikan langkah ini sebelum menetapkan potongan akhir. Jika Anda sudah meluruskan foto tetapi kaki cangkir kini hampir menempel pada batas bawah, kembalikan sebagian koreksi dan bandingkan dengan foto awal. Sedikit kemiringan pada latar sering lebih mudah diterima daripada hilangnya bagian barang yang ingin dilihat pembeli."
+          ]
+        },
+        {
+          "heading": "Menghitung rasio 1 banding 1 dan 4 banding 5",
+          "paragraphs": [
+            "Misalkan foto tegak asli berukuran 3.000 × 4.000 piksel. Untuk membuat gambar persegi terbesar tanpa menambah area baru, sisi terpendek menentukan batasnya. Anda mendapat bidang 3.000 × 3.000 piksel. Selisih tinggi 1.000 piksel dapat dibagi menjadi 500 piksel di atas dan 500 di bawah. Anda juga dapat memangkas 700 di atas dan 300 di bawah jika posisi cangkir menuntutnya. Kedua pilihan menghasilkan dimensi yang sama dengan komposisi berbeda.",
+            "Untuk versi tegak dengan rasio lebar terhadap tinggi 4 banding 5, pertahankan lebar 3.000 piksel. Tingginya menjadi 3.000 × 5 ÷ 4 = 3.750 piksel. Kini hanya 250 piksel tinggi yang perlu dibuang. Tandai posisi pegangan dan bayangan pada kedua versi. Jika teks akan ditempatkan di atas foto tegak, simpan ruang kosong di sana dengan memangkas bagian bawah selama alas cangkir tetap utuh.",
+            "Ada biaya nyata jika Anda membuat versi tegak dari hasil persegi. Dengan tinggi maksimum 3.000 piksel, lebarnya tinggal 2.400 piksel. Luasnya 7,2 juta piksel, sedangkan versi tegak dari berkas asli menyimpan 11,25 juta piksel. Keduanya mungkin cukup untuk layar tujuan, tetapi versi pertama tidak bisa mengembalikan bagian atas meja yang tadi sudah dipotong. Buat setiap rasio dari salinan foto yang masih memiliki seluruh bidang."
+          ]
+        },
+        {
+          "heading": "Membaca cahaya pada permukaan mengilap",
+          "paragraphs": [
+            "Lihat tiga titik pada gambar, yakni sisi cangkir yang menghadap jendela, sisi yang berada dalam bayangan, dan pertemuan alas dengan meja. Ubah kecerahan keseluruhan sedikit demi sedikit sampai badan cangkir terlihat jelas. Kemudian periksa apakah ujung pegangan masih terpisah dari latar. Jika bidang yang semula berbeda berubah menjadi satu area putih, kurangi penyesuaian dan coba kontrol bagian terang secara terpisah.",
+            "Jika tersedia histogram, sisi kiri menggambarkan nada gelap dan sisi kanan menggambarkan nada terang. Foto cangkir putih di depan dinding putih wajar memiliki banyak piksel di sisi kanan. Grafik itu tidak perlu dibuat simetris. Periksa lokasi bagian yang kehilangan detail dengan bantuan indikator area terlalu terang bila tersedia. Titik pantulan lampu yang kecil bisa dibiarkan meskipun sangat terang. Motif yang menghilang di seluruh sisi cangkir perlu mendapat perhatian.",
+            "Coba turunkan bagian terang pada salinan kerja. Jika urat glasir kembali terlihat, periksa apakah hasilnya masih sesuai dengan barang asli. Jika bidang itu tetap rata tanpa tekstur pada berkas sumber yang tersedia, menggelapkannya hanya bisa menghasilkan bidang abu-abu. Untuk menunjukkan motif yang tertutup pantulan, ubah arah cahaya atau kamera lalu potret kembali. Pertahankan sedikit bayangan tempat cangkir menyentuh meja agar posisi alas mudah dikenali."
+          ]
+        },
+        {
+          "heading": "Mengoreksi warna dengan acuan yang tepat",
+          "paragraphs": [
+            "Warna putih pada kertas kemasan, kain, dan keramik belum tentu sama. Cangkir berwarna gading dapat tampak putih bersih jika permukaannya dipakai sebagai acuan netral. Bila Anda memiliki kartu abu-abu netral yang dirancang untuk fotografi, foto kartu itu di bawah cahaya yang sama dengan produk. Gunakan area yang tidak mengilap sebagai titik awal untuk alat keseimbangan putih. Setelah itu, bandingkan lagi dengan warna produk.",
+            "Misalkan foto diambil dekat jendela sementara lampu ruangan berwarna hangat tetap menyala. Tepi kiri cangkir tampak lebih biru, sisi kanan lebih kuning. Satu perubahan suhu warna pada seluruh gambar dapat memperbaiki satu sisi sekaligus memperburuk sisi lainnya. Uji satu foto dengan lampu ruangan dimatikan. Bandingkan kedua sisi pada gambar baru sebelum mencoba koreksi lokal yang rumit.",
+            "Periksa pula pengaturan layar. Mode tampilan yang membuat layar lebih hangat dapat mengubah penilaian Anda terhadap warna foto. Bandingkan dua versi pada layar yang sama, dengan kecerahan yang sama dan tanpa perubahan mode di tengah pengujian. Lalu lihat hasil ekspor di perangkat kedua jika tersedia. Perbedaan antarlayar tetap mungkin terjadi. Untuk varian yang berdekatan, sertakan nama warna dan foto berdampingan di bawah cahaya yang sama."
+          ]
+        },
+        {
+          "heading": "Seberapa jauh ketajaman perlu ditambah",
+          "paragraphs": [
+            "Perbesar foto hingga satu piksel gambar ditampilkan sebagai satu piksel layar jika aplikasi menyediakan tampilan tersebut. Perhatikan batas gelap pada bibir cangkir dan huruf kecil pada cap pembuatnya. Tingkatkan ketajaman perlahan, lalu kembali ke posisi awal untuk membandingkan. Jika muncul garis putih tipis di luar huruf atau tepian terlihat ganda, kurangi efeknya. Garis tambahan itu bisa membuat pembeli mengira ada lis pada keramik.",
+            "Pada sisi yang gelap, bintik halus mungkin berasal dari derau gambar atau dari tekstur bahan. Periksa foto kedua yang memperlihatkan area sama dari sudut sedikit berbeda. Pola yang mengikuti bentuk permukaan memberi alasan untuk berhati-hati saat menghaluskan gambar. Jika sesudah pengurangan derau seluruh permukaan tampak seperti plastik, kembalikan sebagian detail dan periksa lagi pada ukuran tayang.",
+            "Satu percobaan sederhana membantu memisahkan masalah fokus dan masalah skala. Lihat motif pada foto asli, lalu pada hasil yang sudah diperkecil. Bila motif jelas pada gambar besar dan hilang hanya di tampilan kecil, siapkan potongan dekat khusus untuk motif itu. Bila kedua versi tidak pernah memperlihatkannya dengan jelas, pengambilan ulang dengan fokus pada motif lebih berguna daripada menambah ketajaman berulang kali."
+          ]
+        },
+        {
+          "heading": "Mengekspor JPEG untuk katalog daring",
+          "paragraphs": [
+            "Periksa aturan ukuran dari tempat Anda akan menayangkan gambar. Sebagai contoh kerja, anggap sebuah kartu meminta bidang persegi 1.200 × 1.200 piksel. Salinan persegi 3.000 × 3.000 dapat diperkecil menjadi 40 persen dari panjang masing-masing sisi. Jumlah piksel turun dari 9 juta menjadi 1,44 juta. Ukuran berkas dalam byte tidak harus turun dengan persentase yang sama karena cara penyimpanan dan kerumitan gambar juga berpengaruh.",
+            "Buat dua ekspor JPEG dari salinan kerja yang sama, dengan dimensi sama dan tingkat kualitas berbeda. Catat ukuran masing-masing berkas. Buka keduanya pada ukuran penggunaan nyata, lalu perbesar bagian yang memuat garis miring, cap kecil, dan peralihan warna halus. Cari kotak-kotak kecil di latar, tepian huruf yang tampak kotor, atau perubahan warna yang mendadak. Pilih berkas yang paling ringan di antara hasil yang tetap mempertahankan informasi penting.",
+            "Angka kualitas pada satu aplikasi belum tentu memiliki arti yang sama di aplikasi lain. Simpan nama aplikasi, dimensi, dan pilihan ekspor bersama contoh hasil yang disetujui. Jika perlu membuat berkas lebih kecil, mulai lagi dari salinan kerja. Mengedit dan menyimpan ulang berkas JPEG yang sudah dikompresi berkali-kali dapat menambah kerusakan yang terlihat, terutama pada detail kecil dengan kontras tinggi."
+          ]
+        },
+        {
+          "heading": "Uji akhir dari sudut pandang pembeli",
+          "paragraphs": [
+            "Susun tampilan percobaan dengan tiga gambar sesuai urutan yang akan dilihat pengunjung. Perhatikan apa yang bisa diketahui dari tiap foto tanpa membuka keterangan. Minta orang lain menunjuk bagian yang mengilap, menentukan sisi pegangan, lalu menyebutkan motif di dekat alas. Jika dua pertanyaan terakhir sulit dijawab, perbaiki gambar yang bertugas menjelaskan bagian tersebut. Anda tidak harus mengubah seluruh rangkaian.",
+            "Unduh versi yang benar-benar disajikan oleh tempat tayang bila ada fasilitas pratinjau. Bandingkan potongannya dengan berkas yang dikirim. Sebuah kartu dapat menampilkan gambar dengan memangkas bagian samping meskipun berkas aslinya utuh. Jika pegangan hilang hanya di kartu, sesuaikan jarak produk dari tepi atau pengaturan tampilan kartu. Menambah ketajaman pada foto tidak akan menyelesaikan masalah potongan tersebut.",
+            "Terakhir, beri nama yang membedakan fungsi gambar, misalnya cangkir-gading-utama, cangkir-gading-tegak, dan cangkir-gading-glasir. Simpan catatan singkat tentang alasan memilih tiap versi. Saat warna baru datang, Anda dapat mengulang sudut dan pengujian yang sama sambil tetap menilai warna baru secara terpisah. Foto yang konsisten membantu pembeli melihat apa yang memang berbeda di antara produk."
+          ]
+        },
+        {
+          "heading": "Rujukan teknik dan batas contoh",
+          "paragraphs": [
+            "Panduan Google Photos tentang penyuntingan foto di Android menjelaskan pilihan pemotongan, pengaturan cahaya, perbandingan hasil, dan penyimpanan salinan. Dokumentasi Adobe Lightroom untuk perangkat seluler membahas pemilihan area netral dalam pengaturan warna. Panduan Adobe Camera Raw menjelaskan histogram dan hilangnya detail di batas rentang nada, sedangkan dokumentasi ukuran gambar Photoshop membedakan dimensi piksel dan pengambilan sampel ulang. Nama menu dapat berubah menurut perangkat dan versi. Cangkir, dimensi, dan percobaan di sini adalah contoh latihan mandiri."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Simpan foto asli dan tentukan bagian produk yang harus tetap terlihat.",
+        "Bandingkan warna, bentuk, dan detail dengan barang yang difoto sebelum mengekspor.",
+        "Periksa hasil unduhan pada ukuran tayang dan pastikan berkas yang dikirim adalah versi yang disetujui."
+      ],
+      "wordCount": 1815,
+      "readingMinutes": 9,
+      "terms": [
+        "edit foto di HP",
+        "rasio foto katalog",
+        "keseimbangan putih",
+        "ekspor JPEG",
+        "ketajaman gambar",
+        "koreksi perspektif"
+      ]
+    },
+    "en": {
+      "title": "How to edit product photos on a phone and keep colours and shapes accurate",
+      "category": "Product photography",
+      "summary": "Learn how to crop a picture, adjust light, check colour and export a JPEG on your phone by preparing three different catalogue views of a single cup.",
+      "sections": [
+        {
+          "heading": "When a white cup loses its handle",
+          "paragraphs": [
+            "Consider two photographs of the same cup. The first looks bright at full screen, with an almost white background. Shrink it to the size of a product card and the outside of the handle disappears into the background. In the second picture, the right side of the cup looks a little darker. You can still see the curve of the handle and the gap between the handle and the body. For someone trying to picture what it would be like to pick up the cup, the second photograph gives a clearer answer.",
+            "Use this comparison to decide what you want from the edit. Imagine you need a square main image, a portrait view for a story about how the cup was made and a close-up showing the texture of the glaze. One photograph may supply all three if it contains enough detail. Each view has a distinct job. The main image shows the complete shape, the portrait leaves room for context and the detail shot lets people examine the surface.",
+            "Before touching a slider, write down a question for each view. Can you see the full width of the handle? Where does the glossy finish meet the unglazed surface? Is the colour at the rim the same as at the base? These questions give you a practical way to decide when to stop editing. They also give a second person something specific to look for when you ask for feedback."
+          ]
+        },
+        {
+          "heading": "Inspecting the original before you edit",
+          "paragraphs": [
+            "Open the camera file closest to the original capture. If you have several copies, check their pixel dimensions and inspect the same detail in each. A file sent through a messaging service may have been reduced in size. A version that looks sharp when it fills a small screen may lack the fine lines you need for a close-up. Zoom in on the raised pattern in the ceramic or the lettering on the base and see which file actually preserves it.",
+            "Make a working copy and keep one untouched original. Some editing apps allow you to reverse changes while they retain an edit history. What you can undo depends on the software and how you saved the image. A separate copy is useful when you want to try another composition without relying on the history on a particular device. Make sure you can reopen the original before going further.",
+            "Look for three problems that are easier to solve at the time of capture. The camera may have focused on the cloth behind the cup. A window reflection may cover the pattern. Part of the handle may already be outside the frame. If one of these problems hides an important feature, try taking the picture again while changing just one condition. For example, turn the cup slightly until the reflection moves off the pattern, then check that the handle still has a recognisable shape from the new angle."
+          ]
+        },
+        {
+          "heading": "Straightening a picture without distorting the product",
+          "paragraphs": [
+            "Choose a reference that was level in the scene. The front edge of a level shelf can help you judge camera tilt when you face the shelf straight on. The long edges of a table naturally appear to converge as they recede into the distance. Forcing them to run parallel can make the mouth of the cup appear too wide. Use the grid in the crop tool to see what happens when you rotate the picture a small amount.",
+            "Compare the width of the rim, the height of the body and the shape of the opening in the handle before and after the correction. A circular rim looks elliptical when you look down at it from an angle. Turning that ellipse into a perfect circle can give a misleading impression of the viewpoint. If the catalogue needs an overhead view, take another photograph with the camera directly above the object.",
+            "Perspective correction can trim the edges of the picture. Complete that step before setting your final crop. If you have straightened the picture and the foot of the cup now almost touches the lower edge of the frame, back off the correction and compare it with the original. A slight slope in the background may be easier to live with than losing part of the object a customer wants to inspect."
+          ]
+        },
+        {
+          "heading": "Calculating square and four by five crops",
+          "paragraphs": [
+            "Suppose your original portrait photograph measures 3,000 × 4,000 pixels. To make the largest square crop without extending the picture, take the shorter side as your limit. You have a field of 3,000 × 3,000 pixels. You could remove 500 pixels at the top and 500 at the bottom to account for the difference of 1,000 pixels in height. You could also take 700 off the top and 300 off the bottom if the position of the cup calls for it. The dimensions are identical, yet the two compositions will look different.",
+            "For a portrait view with a width to height ratio of four to five, keep the full width of 3,000 pixels. The height becomes 3,000 × 5 ÷ 4 = 3,750 pixels. Now you only need to remove 250 pixels in height. Note where the handle and the shadow fall in both versions. If you plan to place text above the product in the portrait view, save some empty space there by trimming the bottom, provided you can still see the entire base.",
+            "There is a cost to making your portrait crop from the square picture. With a maximum height of 3,000 pixels, the width falls to 2,400 pixels. That gives you 7.2 million pixels, compared with 11.25 million pixels in the portrait view cropped directly from the original. Either may be enough for the intended display, but the first cannot bring back the top of the table you removed earlier. Prepare each aspect ratio from a copy that still contains the full scene."
+          ]
+        },
+        {
+          "heading": "Reading the light on a glossy surface",
+          "paragraphs": [
+            "Look at three places in the picture, the side of the cup facing the window, the side in shadow and the point where the base meets the table. Adjust overall brightness in small steps until the body of the cup is easy to see. Then check whether you can still distinguish the far edge of the handle from the background. If previously separate areas merge into a white patch, reduce the adjustment and try working on the highlights separately.",
+            "If your editor provides a histogram, its left side represents darker tones and its right side represents brighter ones. A white cup against a white wall can naturally put many pixels on the right. There is no need to make the graph symmetrical. Use the highlight clipping indicator, if available, to locate areas that have lost detail. A tiny reflection of a light may be fine even if it is very bright. A pattern disappearing across an entire side of the cup deserves closer attention.",
+            "Try reducing the highlights on the working copy. If the fine lines in the glaze reappear, check that they still resemble the real surface. If the available source file contains a uniform area with no texture, darkening it may simply leave a grey patch. To reveal a pattern hidden by a reflection, change the direction of the light or move the camera and take another photograph. Keep some shadow where the cup meets the table to help the viewer locate its base."
+          ]
+        },
+        {
+          "heading": "Choosing a reliable reference for colour",
+          "paragraphs": [
+            "White packaging paper, cloth and ceramic need not be the same colour. An ivory cup can look pure white if you use its surface as the neutral reference. If you have a neutral grey card designed for photography, take a reference picture with the card under the same light as the product. Use an area free of glare as a starting point for the white balance tool. Then check the result against the product itself.",
+            "Suppose you took the photograph near a window while a warm room light was on. The left edge of the cup looks bluer and the right side looks more yellow. A single temperature change across the picture might improve one side while making the other worse. Try another shot with the room light switched off. Review both edges of the new photograph before attempting a complicated series of local corrections.",
+            "Check the display settings as well. A display mode that makes the screen warmer can affect your judgement of colour. Compare two versions on the same screen at the same brightness, keeping the display mode constant throughout the test. Then view the exported image on a second device if you have one. Screens can still differ. For closely related product variants, include colour names and a side-by-side photograph taken under the same lighting."
+          ]
+        },
+        {
+          "heading": "Deciding how much sharpening to apply",
+          "paragraphs": [
+            "Zoom in until one image pixel corresponds to one display pixel if your app offers that view. Look at the dark edge of the rim and the small letters in the maker’s mark. Increase sharpening gradually, then return to the starting position for comparison. If a narrow white line appears around the lettering or an edge looks doubled, reduce the effect. That extra line could give a buyer the impression that the ceramic has a decorative border.",
+            "In the darker parts of the photograph, fine specks might come from image noise or from the texture of the material. Check a second photograph that shows the same area from a slightly different angle. A pattern that follows the surface is a good reason to take care when smoothing the image. If noise reduction leaves the entire surface looking like plastic, restore some detail and check again at the intended viewing size.",
+            "A simple comparison can separate a focus problem from a display size problem. Look at the pattern in the original and then in the reduced image. If the pattern is clear in the larger picture and disappears only at a small size, prepare a separate close-up to show it. If neither file ever showed the pattern clearly, a new photograph focused on the pattern will be more useful than repeated sharpening."
+          ]
+        },
+        {
+          "heading": "Exporting a JPEG for an online catalogue",
+          "paragraphs": [
+            "Check the image requirements of the place where you intend to publish the picture. As a working example, suppose a product card calls for a square field of 1,200 × 1,200 pixels. You can reduce your 3,000 × 3,000 square copy to 40 per cent of the length of each side. The pixel count falls from 9 million to 1.44 million. The file size in bytes need not decrease in the same proportion because the encoding and the complexity of the picture also matter.",
+            "Make two JPEG exports from the same working copy at the same dimensions with different quality settings. Record the size of each file. Open both at the intended display size, then enlarge the areas containing diagonal lines, small lettering and gentle transitions between colours. Look for blocks in the background, smudges around letters and abrupt steps in areas that should look smooth. Of the versions that keep the essential information intact, choose the smaller file.",
+            "A quality number in one app may mean something different in another. Keep the name of the app, pixel dimensions and export setting alongside an approved example. If you need a lighter file, return to the working copy. Repeatedly editing and saving a previously compressed JPEG can introduce additional visible damage, particularly around small details with strong contrast."
+          ]
+        },
+        {
+          "heading": "A final review from the buyer’s point of view",
+          "paragraphs": [
+            "Arrange the three images in the order in which a visitor will see them. Consider what you can learn from each picture before opening the description. Ask someone else to point out the glossy area, identify which side the handle is on and describe the pattern near the base. If the last two questions are hard to answer, improve the specific view responsible for showing that feature. You may be able to leave the rest of the set alone.",
+            "If a preview is available, download the version actually served by the publishing platform. Compare its framing with the file you supplied. A card can crop the sides of a picture on screen even though the source file is complete. If the handle disappears only on the card, adjust the clearance between the product and the edge or change the card’s display setting. Sharpening the photograph cannot correct that framing problem.",
+            "Finally, name the pictures according to their purpose, for instance ivory-cup-main, ivory-cup-portrait and ivory-cup-glaze. Keep a short note of why you selected each version. When a new colour arrives, you can repeat the angles and checks while evaluating that shade on its own merits. Consistent pictures help buyers see the differences that actually exist between products."
+          ]
+        },
+        {
+          "heading": "Technical references and scope of the example",
+          "paragraphs": [
+            "Google Photos Help on editing photographs on Android covers cropping, light adjustments, comparisons and saving copies. Adobe’s Lightroom mobile guidance on colour explains how to select a neutral area. The Adobe Camera Raw guide describes histograms and detail lost at the limits of the tonal range. Photoshop documentation on image size distinguishes pixel dimensions from resampling. Menu names vary with device and version. The cup, measurements and comparisons are examples for independent practice."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the original photo and decide which parts of the product need to stay visible.",
+        "Compare colour, shape and surface detail with the item itself before you export.",
+        "Check the downloaded result at its display size and confirm you are sending the approved version."
+      ],
+      "wordCount": 2248,
+      "readingMinutes": 11,
+      "terms": [
+        "mobile photo editing",
+        "catalogue aspect ratio",
+        "white balance",
+        "JPEG export",
+        "image sharpening",
+        "perspective correction"
+      ]
+    },
+    "ms": {
+      "title": "Cara menyunting foto produk di telefon agar warna dan bentuknya tepat",
+      "category": "Fotografi produk",
+      "summary": "Pelajari cara memangkas foto, melaras cahaya, menyemak warna dan mengeksport JPEG di telefon dengan menyediakan tiga paparan katalog bagi sebuah cawan.",
+      "sections": [
+        {
+          "heading": "Apabila pemegang cawan putih seakan-akan hilang",
+          "paragraphs": [
+            "Bayangkan dua foto cawan yang sama. Pada skrin penuh, foto pertama kelihatan cerah dengan latar yang hampir putih. Sebaik sahaja dikecilkan ke saiz kad produk, bahagian luar pemegang tenggelam dalam warna latar. Dalam foto kedua, sisi kanan cawan kelihatan sedikit gelap. Lengkungan pemegang masih jelas, begitu juga ruang di antara pemegang dengan badan cawan. Bagi pembeli yang cuba membayangkan cara memegang cawan itu, foto kedua memberi jawapan yang lebih jelas.",
+            "Gunakan perbandingan ini untuk menetapkan tujuan suntingan. Katakan anda perlu menyediakan gambar utama berbentuk segi empat sama, foto menegak bagi cerita tentang proses pembuatan dan paparan dekat yang menunjukkan tekstur saduran seramik. Satu foto mungkin memadai untuk ketiga-tiganya jika butirannya mencukupi. Setiap gambar ada tujuan tersendiri. Gambar utama menunjukkan bentuk keseluruhan, foto menegak memberi ruang untuk menerangkan suasana dan gambar dekat membantu orang meneliti permukaan.",
+            "Sebelum menggerakkan sebarang pelaras, tulis satu soalan untuk setiap gambar. Bolehkah anda melihat seluruh lebar pemegang? Di manakah sempadan antara bahagian berkilat dengan bahagian tanpa saduran? Adakah warna di bibir cawan sama dengan warna di bahagian bawah? Soalan ini memberi anda ukuran yang jelas untuk menentukan bila suntingan sudah memadai. Orang yang diminta menyemak hasilnya juga tahu perkara yang perlu diperhatikan."
+          ]
+        },
+        {
+          "heading": "Menilai foto asal sebelum menyunting",
+          "paragraphs": [
+            "Buka fail kamera yang paling hampir dengan rakaman asal. Jika terdapat beberapa salinan, lihat dimensi piksel dan periksa butiran yang sama pada setiap salinan. Fail yang diterima melalui aplikasi pesanan mungkin sudah dikecilkan. Foto yang kelihatan tajam apabila memenuhi skrin kecil mungkin tidak menyimpan garis halus yang diperlukan untuk paparan dekat. Besarkan bahagian bercorak timbul pada seramik atau tulisan di tapak cawan untuk melihat perbezaannya.",
+            "Buat salinan kerja dan simpan satu fail asal tanpa sebarang pindaan. Sesetengah aplikasi membenarkan anda membatalkan perubahan selagi sejarah suntingan masih tersedia. Apa yang boleh dipulihkan bergantung pada aplikasi dan cara fail disimpan. Salinan berasingan memudahkan anda mencuba susunan kedua tanpa bergantung pada sejarah suntingan pada satu peranti. Pastikan fail asal boleh dibuka semula sebelum anda meneruskan kerja.",
+            "Cari tiga masalah yang lebih mudah diselesaikan ketika mengambil gambar. Kamera mungkin memfokus pada kain di belakang cawan. Pantulan tingkap mungkin menutupi corak. Sebahagian pemegang mungkin berada di luar bingkai. Jika salah satu masalah ini menyembunyikan ciri utama, ambil gambar semula dengan mengubah satu keadaan sahaja. Misalnya, pusingkan cawan sedikit hingga pantulan beralih daripada corak, kemudian pastikan bentuk pemegang masih jelas dari sudut baharu."
+          ]
+        },
+        {
+          "heading": "Meluruskan foto sambil mengekalkan perkadaran",
+          "paragraphs": [
+            "Pilih rujukan yang memang rata di tempat gambar diambil. Tepi hadapan rak yang mendatar boleh membantu anda menilai kecondongan kamera jika anda menghadap rak dari depan. Kedua-dua sisi meja yang memanjang ke belakang akan kelihatan semakin rapat kerana perspektif. Memaksa kedua-dua tepi itu supaya selari boleh menyebabkan mulut cawan kelihatan terlalu lebar. Gunakan grid pada alat pemangkasan untuk memerhatikan perubahan apabila gambar diputar sedikit.",
+            "Bandingkan lebar bahagian atas, tinggi badan dan bentuk bukaan pemegang sebelum dan selepas pembetulan. Bibir cawan berbentuk bulat kelihatan bujur apabila dilihat dari atas pada sudut condong. Mengubah bentuk bujur itu menjadi bulatan sempurna boleh memberi gambaran yang salah tentang sudut rakaman. Jika katalog memerlukan pandangan dari atas, ambil satu lagi foto dengan kamera tepat di atas objek.",
+            "Pembetulan perspektif boleh memangkas tepi gambar. Selesaikan langkah ini sebelum menetapkan potongan akhir. Jika gambar sudah lurus tetapi tapak cawan kini hampir menyentuh sempadan bawah, kurangkan sedikit pembetulan dan bandingkan dengan foto asal. Sedikit kecondongan pada latar mungkin lebih mudah diterima berbanding kehilangan sebahagian barang yang ingin diperiksa oleh pembeli."
+          ]
+        },
+        {
+          "heading": "Mengira nisbah satu dengan satu dan empat dengan lima",
+          "paragraphs": [
+            "Katakan foto menegak asal berukuran 3,000 × 4,000 piksel. Untuk mendapatkan potongan segi empat sama terbesar tanpa menambah kawasan baharu, gunakan sisi terpendek sebagai had. Anda akan mendapat bidang 3,000 × 3,000 piksel. Perbezaan tinggi sebanyak 1,000 piksel boleh dibahagi sama rata dengan membuang 500 piksel di atas dan 500 di bawah. Anda juga boleh memangkas 700 di atas dan 300 di bawah mengikut kedudukan cawan. Kedua-duanya mempunyai dimensi yang sama tetapi susunannya berbeza.",
+            "Bagi versi menegak dengan nisbah lebar kepada tinggi empat dengan lima, kekalkan lebar 3,000 piksel. Tinggi yang diperlukan ialah 3,000 × 5 ÷ 4 = 3,750 piksel. Kini hanya 250 piksel pada ketinggian yang perlu dibuang. Perhatikan kedudukan pemegang dan bayang-bayang dalam kedua-dua versi. Jika anda ingin meletakkan teks di bahagian atas foto menegak, kekalkan ruang kosong di situ dengan memangkas bahagian bawah selagi seluruh tapak cawan masih kelihatan.",
+            "Ada kesannya jika anda membuat versi menegak daripada hasil segi empat sama. Dengan tinggi maksimum 3,000 piksel, lebarnya tinggal 2,400 piksel. Jumlahnya 7.2 juta piksel, berbanding 11.25 juta piksel bagi versi menegak yang dibuat terus daripada fail asal. Kedua-duanya mungkin memadai untuk skrin sasaran, namun versi pertama tidak dapat mengembalikan bahagian atas meja yang dipangkas lebih awal. Sediakan setiap nisbah daripada salinan yang masih merangkumi keseluruhan gambar."
+          ]
+        },
+        {
+          "heading": "Menilai cahaya pada permukaan berkilat",
+          "paragraphs": [
+            "Lihat tiga tempat dalam gambar, iaitu sisi cawan yang menghadap tingkap, sisi yang berada dalam bayang-bayang dan titik pertemuan tapak dengan meja. Laraskan kecerahan keseluruhan sedikit demi sedikit sehingga badan cawan jelas. Kemudian periksa sama ada hujung pemegang masih dapat dibezakan daripada latar. Jika dua kawasan yang berbeza kini kelihatan seperti satu tompok putih, kurangkan pelarasan dan cuba kawalan bahagian cerah secara berasingan.",
+            "Jika aplikasi menyediakan histogram, bahagian kiri mewakili tona gelap manakala bahagian kanan mewakili tona cerah. Foto cawan putih di hadapan dinding putih memang boleh mempunyai banyak piksel di sebelah kanan. Graf itu tidak perlu dibuat simetri. Gunakan penunjuk kawasan terlalu cerah jika ada untuk mengesan tempat yang kehilangan butiran. Pantulan kecil daripada lampu mungkin boleh dibiarkan walaupun sangat terang. Corak yang hilang pada seluruh sisi cawan memerlukan perhatian.",
+            "Cuba kurangkan kecerahan bahagian paling terang pada salinan kerja. Jika urat halus pada saduran kembali kelihatan, periksa sama ada hasilnya masih menyerupai permukaan sebenar. Jika fail sumber hanya mengandungi kawasan rata tanpa tekstur, menggelapkannya mungkin sekadar menghasilkan tompok kelabu. Untuk menunjukkan corak yang terlindung oleh pantulan, ubah arah cahaya atau kedudukan kamera dan ambil foto semula. Kekalkan sedikit bayang-bayang di tempat cawan menyentuh meja supaya kedudukan tapaknya jelas."
+          ]
+        },
+        {
+          "heading": "Memilih rujukan warna yang sesuai",
+          "paragraphs": [
+            "Warna putih pada kertas pembungkus, kain dan seramik boleh berbeza. Cawan berwarna gading boleh kelihatan putih bersih jika permukaannya dipilih sebagai rujukan neutral. Jika anda mempunyai kad kelabu neutral yang direka untuk fotografi, ambil gambar kad itu di bawah cahaya yang sama dengan produk. Pilih bahagian tanpa silau sebagai titik permulaan untuk alat imbangan putih. Kemudian bandingkan hasilnya dengan barang sebenar.",
+            "Bayangkan gambar diambil berhampiran tingkap ketika lampu bilik dengan cahaya kekuningan masih menyala. Tepi kiri cawan kelihatan lebih biru manakala bahagian kanan lebih kuning. Satu pelarasan suhu warna bagi seluruh gambar mungkin memperbaik satu sisi sambil menjejaskan sisi yang lain. Cuba ambil satu foto dengan lampu bilik dipadamkan. Periksa kedua-dua tepi dalam foto baharu sebelum mencuba pembetulan setempat yang rumit.",
+            "Semak juga tetapan paparan. Mod yang membuatkan skrin kelihatan lebih kekuningan boleh mempengaruhi penilaian warna. Bandingkan dua versi pada skrin yang sama dengan kecerahan yang sama dan kekalkan mod paparan sepanjang ujian. Kemudian lihat hasil eksport pada peranti kedua jika ada. Perbezaan antara skrin masih boleh berlaku. Bagi pilihan warna yang hampir sama, sertakan nama warna dan gambar kedua-duanya bersebelahan di bawah cahaya yang sama."
+          ]
+        },
+        {
+          "heading": "Menentukan tahap ketajaman yang diperlukan",
+          "paragraphs": [
+            "Besarkan foto sehingga satu piksel gambar sepadan dengan satu piksel skrin jika aplikasi menawarkan paparan tersebut. Perhatikan tepi gelap pada bibir cawan dan huruf kecil pada cap pembuatnya. Tingkatkan ketajaman secara beransur-ansur, kemudian kembali ke kedudukan asal untuk membuat perbandingan. Jika muncul garis putih halus di luar huruf atau tepi kelihatan berganda, kurangkan kesannya. Garis tambahan itu boleh membuat pembeli menyangka terdapat jalur hiasan pada seramik.",
+            "Pada bahagian gelap, bintik halus mungkin berpunca daripada hingar imej atau tekstur bahan. Semak gambar kedua yang menunjukkan bahagian sama dari sudut sedikit berbeza. Corak yang mengikut bentuk permukaan memberi sebab untuk berhati-hati ketika melicinkan gambar. Jika seluruh permukaan kelihatan seperti plastik selepas pengurangan hingar, pulihkan sedikit butiran dan semak semula pada saiz paparan sebenar.",
+            "Satu ujian mudah boleh membezakan masalah fokus daripada masalah saiz paparan. Lihat corak pada foto asal, kemudian pada hasil yang telah dikecilkan. Jika corak jelas dalam gambar besar dan hanya hilang dalam paparan kecil, sediakan potongan dekat khusus untuk corak tersebut. Jika kedua-dua fail tidak pernah menunjukkan corak dengan jelas, mengambil gambar semula dengan fokus pada corak itu lebih berguna daripada menambah ketajaman berulang kali."
+          ]
+        },
+        {
+          "heading": "Mengeksport JPEG untuk katalog dalam talian",
+          "paragraphs": [
+            "Semak keperluan saiz di tempat gambar akan dipaparkan. Sebagai contoh latihan, andaikan kad produk memerlukan bidang segi empat sama 1,200 × 1,200 piksel. Anda boleh mengecilkan salinan 3,000 × 3,000 kepada 40 peratus daripada panjang setiap sisi. Jumlah piksel menurun daripada 9 juta kepada 1.44 juta. Saiz fail dalam bait tidak semestinya berkurang mengikut kadar yang sama kerana kaedah pengekodan dan kerumitan gambar turut mempengaruhi hasilnya.",
+            "Hasilkan dua fail JPEG daripada salinan kerja yang sama dengan dimensi serupa tetapi tetapan kualiti berbeza. Catat saiz kedua-dua fail. Buka pada saiz penggunaan sebenar, kemudian besarkan kawasan yang mengandungi garis serong, cap kecil dan peralihan warna yang lembut. Cari petak kecil pada latar, kesan comot di sekeliling huruf atau perubahan warna mendadak pada permukaan yang sepatutnya sekata. Pilih fail terkecil antara versi yang masih mengekalkan maklumat penting.",
+            "Angka kualiti dalam satu aplikasi mungkin membawa maksud yang berbeza dalam aplikasi lain. Simpan nama aplikasi, dimensi piksel dan tetapan eksport bersama contoh yang diluluskan. Jika anda memerlukan fail lebih kecil, mulakan semula daripada salinan kerja. Menyunting dan menyimpan berulang kali fail JPEG yang sudah dimampatkan boleh menambah kecacatan yang kelihatan, khususnya di sekitar butiran kecil dengan kontras tinggi."
+          ]
+        },
+        {
+          "heading": "Semakan akhir dari sudut pembeli",
+          "paragraphs": [
+            "Susun ketiga-tiga gambar mengikut urutan yang akan dilihat pengunjung. Fikirkan maklumat yang boleh diperoleh daripada setiap foto sebelum membaca keterangan. Minta orang lain menunjukkan bahagian berkilat, mengenal pasti kedudukan pemegang dan menerangkan corak berhampiran tapak. Jika dua soalan terakhir sukar dijawab, perbaik paparan yang sepatutnya menunjukkan ciri tersebut. Gambar lain mungkin boleh dikekalkan.",
+            "Jika kemudahan pratonton tersedia, muat turun versi yang benar-benar dipaparkan oleh platform berkenaan. Bandingkan bingkainya dengan fail yang dihantar. Kad produk boleh memotong sisi gambar pada skrin walaupun fail sumber masih lengkap. Jika pemegang hilang hanya pada kad, laraskan jarak produk dari tepi atau ubah tetapan paparan kad. Menambah ketajaman foto tidak akan menyelesaikan masalah bingkai itu.",
+            "Akhir sekali, namakan gambar mengikut kegunaannya, misalnya cawan-gading-utama, cawan-gading-menegak dan cawan-gading-saduran. Simpan nota pendek tentang sebab setiap versi dipilih. Apabila warna baharu tiba, anda boleh mengulangi sudut rakaman dan semakan yang sama sambil menilai warna itu secara berasingan. Foto yang konsisten memudahkan pembeli mengenal pasti perbezaan sebenar antara produk."
+          ]
+        },
+        {
+          "heading": "Rujukan teknikal dan skop contoh",
+          "paragraphs": [
+            "Bantuan Google Photos tentang penyuntingan foto pada Android menerangkan pemangkasan, pelarasan cahaya, perbandingan dan penyimpanan salinan. Panduan warna Adobe Lightroom untuk peranti mudah alih menjelaskan cara memilih kawasan neutral. Panduan Adobe Camera Raw menghuraikan histogram dan kehilangan butiran di hujung julat tona. Dokumentasi saiz imej Photoshop membezakan dimensi piksel dan pensampelan semula. Nama menu bergantung pada peranti dan versi. Cawan, ukuran dan perbandingan dalam panduan ini ialah contoh untuk latihan kendiri."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Simpan foto asal dan tentukan bahagian produk yang mesti kelihatan.",
+        "Bandingkan warna, bentuk dan butiran permukaan dengan barang sebenar sebelum mengeksport.",
+        "Semak hasil muat turun pada saiz paparan dan pastikan fail yang dihantar ialah versi yang diluluskan."
+      ],
+      "wordCount": 1852,
+      "readingMinutes": 9,
+      "terms": [
+        "suntingan foto telefon",
+        "nisbah foto katalog",
+        "imbangan putih",
+        "eksport JPEG",
+        "ketajaman imej",
+        "pembetulan perspektif"
+      ]
+    },
+    "fr": {
+      "title": "Retoucher une photo de produit sur téléphone en respectant ses couleurs et sa forme",
+      "category": "Photographie de produits",
+      "summary": "Du recadrage à l’export JPEG, préparez trois vues d’une tasse pour un catalogue et vérifiez la lumière, les couleurs et les détails sur votre téléphone.",
+      "sections": [
+        {
+          "heading": "Quand une tasse blanche perd son anse",
+          "paragraphs": [
+            "Imaginez deux photographies de la même tasse. En plein écran, la première est lumineuse, sur un fond presque blanc. Réduite au format d’une vignette de catalogue, elle laisse à peine deviner le bord extérieur de l’anse. Sur la seconde, le côté droit de la tasse est un peu plus sombre. On distingue encore la courbe de l’anse et l’espace qui la sépare du corps de la tasse. Pour une personne qui cherche à se représenter la prise en main, la seconde photo apporte une réponse plus claire.",
+            "Partez de cette comparaison pour définir le but de la retouche. Supposons que vous deviez préparer une vue principale carrée, un portrait pour raconter les étapes de fabrication et un gros plan sur la texture de l’émail. Un seul cliché peut suffire si les détails y sont assez précis. Chaque vue joue un rôle distinct. La première montre toute la forme, la deuxième donne une place au contexte et la dernière permet d’examiner la surface.",
+            "Avant de toucher aux curseurs, notez une question pour chaque vue. Voit-on toute la largeur de l’anse ? Où s’arrête la partie brillante et où commence la terre sans émail ? La couleur du bord est-elle la même que celle du pied ? Ces questions vous donnent un critère concret pour décider quand arrêter la retouche. Elles orientent aussi le regard de la personne à qui vous demanderez un avis."
+          ]
+        },
+        {
+          "heading": "Examiner le fichier d’origine avant la retouche",
+          "paragraphs": [
+            "Ouvrez le fichier qui se rapproche le plus de la prise de vue initiale. Si vous disposez de plusieurs exemplaires, relevez leurs dimensions en pixels et inspectez le même détail sur chacun. Une messagerie a pu réduire la taille de la photo lors de l’envoi. Un exemplaire qui paraît net sur un petit écran peut avoir perdu les lignes fines dont vous avez besoin pour le gros plan. Agrandissez le décor en relief ou les lettres de la marque sous la tasse pour en juger.",
+            "Préparez une copie de travail et gardez un original intact. Certaines applications permettent de revenir sur les réglages tant qu’elles disposent de l’historique des modifications. Cette possibilité dépend du logiciel et du mode d’enregistrement. Une copie distincte vous permettra de tester une seconde composition sans dépendre de l’historique conservé sur un appareil en particulier. Vérifiez que vous pouvez rouvrir l’original avant de continuer.",
+            "Repérez trois difficultés plus faciles à résoudre au moment de la prise de vue. La mise au point a pu se faire sur le tissu derrière la tasse. Le reflet de la fenêtre peut masquer le décor. Une partie de l’anse peut se trouver hors du cadre. Si un détail essentiel manque pour une de ces raisons, reprenez la photo en changeant une seule condition. Tournez par exemple la tasse pour décaler le reflet, puis vérifiez si la forme de l’anse reste lisible sous ce nouvel angle."
+          ]
+        },
+        {
+          "heading": "Redresser une image en conservant les proportions",
+          "paragraphs": [
+            "Choisissez un repère véritablement horizontal dans la scène. Le bord avant d’une étagère de niveau peut vous aider à évaluer l’inclinaison du téléphone si vous lui faites face. Les bords d’une table qui s’éloignent de vous ont naturellement tendance à converger sous l’effet de la perspective. Les rendre parallèles à tout prix risque de donner une largeur excessive à l’ouverture de la tasse. Utilisez le quadrillage de l’outil de recadrage pour observer les effets d’une légère rotation.",
+            "Comparez la largeur du bord supérieur, la hauteur du corps et la forme du vide dans l’anse avant et après correction. Le bord circulaire d’une tasse prend la forme d’une ellipse quand on le regarde en plongée oblique. Ramener cette ellipse à un cercle parfait peut donner une fausse idée de l’angle de vue. Si le catalogue demande une vue de dessus, prenez une autre photo en plaçant l’appareil à la verticale de l’objet.",
+            "La correction de perspective peut rogner les bords. Terminez cette étape avant de fixer le cadrage définitif. Si le pied de la tasse touche presque le bas de l’image après redressement, réduisez un peu la correction et comparez avec l’original. Une légère inclinaison du décor est parfois plus facile à accepter que la disparition d’une partie de l’objet que le client souhaite examiner."
+          ]
+        },
+        {
+          "heading": "Calculer un recadrage carré ou vertical au format 4 sur 5",
+          "paragraphs": [
+            "Prenons une photographie verticale de 3 000 × 4 000 pixels. Pour obtenir le plus grand carré possible sans étendre la scène, le côté le plus court fixe la limite. Vous disposez d’un champ de 3 000 × 3 000 pixels. Vous pouvez répartir la différence de hauteur de 1 000 pixels en retirant 500 pixels en haut et 500 en bas. Selon la position de la tasse, vous pourriez aussi retirer 700 pixels en haut et 300 en bas. Les deux images auront les mêmes dimensions et des compositions différentes.",
+            "Pour une vue verticale dont le rapport entre largeur et hauteur vaut quatre cinquièmes, conservez la largeur de 3 000 pixels. La hauteur se calcule ainsi, 3 000 × 5 ÷ 4 = 3 750 pixels. Il suffit donc de retirer 250 pixels en hauteur. Repérez la place de l’anse et de l’ombre sur les deux versions. Si un texte doit figurer au-dessus de la tasse, préservez l’espace libre en haut et rognez le bas, à condition de garder tout le pied de la tasse.",
+            "Que se passe-t-il si vous partez du carré pour préparer le portrait ? Avec une hauteur maximale de 3 000 pixels, la largeur tombe à 2 400 pixels. Vous obtenez 7,2 millions de pixels, contre 11,25 millions avec le portrait tiré directement de la photo d’origine. Les deux versions peuvent convenir à l’écran visé, mais la première a perdu la partie haute de la table éliminée auparavant. Préparez chaque format à partir d’une copie où figure encore toute la scène."
+          ]
+        },
+        {
+          "heading": "Lire la lumière sur une surface brillante",
+          "paragraphs": [
+            "Observez trois endroits de l’image, le côté de la tasse tourné vers la fenêtre, le côté à l’ombre et le point de contact du pied avec la table. Ajustez la luminosité générale par petites touches jusqu’à bien voir le corps de la tasse. Vérifiez ensuite que vous distinguez toujours le bord de l’anse sur le fond. Si des zones auparavant distinctes forment une seule tache blanche, atténuez la correction et essayez d’agir séparément sur les hautes lumières.",
+            "Si votre application propose un histogramme, sa gauche représente les tons sombres et sa droite les tons clairs. Il est naturel qu’une tasse blanche devant un mur blanc concentre de nombreux pixels à droite. Rien ne vous oblige à rendre le graphique symétrique. Utilisez l’indicateur d’écrêtage des hautes lumières, si disponible, pour situer les zones qui ont perdu du détail. Un minuscule reflet de lampe peut rester très lumineux. La disparition du motif sur tout un côté demande davantage d’attention.",
+            "Réduisez les hautes lumières sur la copie de travail. Si les fines veinures de l’émail réapparaissent, vérifiez qu’elles ressemblent toujours à la surface réelle. Si le fichier disponible contient une plage uniforme sans texture, l’assombrir risque simplement de produire une tache grise. Pour révéler un motif caché par un reflet, déplacez la source lumineuse ou l’appareil et refaites la photo. Conservez un peu d’ombre au contact de la table pour situer le pied de la tasse."
+          ]
+        },
+        {
+          "heading": "Choisir une référence fiable pour la couleur",
+          "paragraphs": [
+            "Le papier d’emballage, le tissu et la céramique peuvent présenter des blancs différents. Une tasse ivoire risque de devenir parfaitement blanche si vous choisissez sa surface comme référence neutre. Si vous possédez une charte de gris neutre destinée à la photographie, photographiez-la sous le même éclairage que le produit. Prenez une zone sans reflet comme point de départ pour la balance des blancs. Comparez ensuite le résultat avec l’objet.",
+            "Supposons que vous ayez pris la photo près d’une fenêtre sous la lumière chaude d’une lampe restée allumée. Le bord gauche de la tasse tire vers le bleu et le côté droit vers le jaune. Modifier la température de couleur de toute l’image peut améliorer un côté en dégradant l’autre. Essayez une nouvelle prise de vue en éteignant la lampe. Examinez les deux côtés de ce cliché avant de tenter une série de corrections locales complexes.",
+            "Contrôlez également les réglages de l’écran. Un mode qui réchauffe l’affichage peut influencer votre appréciation de la couleur. Comparez deux versions sur le même écran, à luminosité constante, en gardant le même mode pendant tout le test. Examinez ensuite le fichier exporté sur un second appareil si possible. Des écarts entre écrans restent possibles. Pour des variantes proches, indiquez le nom de chaque teinte et montrez les produits côte à côte sous le même éclairage."
+          ]
+        },
+        {
+          "heading": "Jusqu’où accentuer la netteté",
+          "paragraphs": [
+            "Agrandissez la photo jusqu’à faire correspondre un pixel de l’image à un pixel de l’écran si votre application le permet. Observez le bord sombre de la tasse et les petites lettres de la marque du fabricant. Accentuez progressivement la netteté, puis revenez à la position initiale pour comparer. Si une fine ligne blanche apparaît autour des lettres ou si les contours se dédoublent, réduisez l’effet. Cette ligne pourrait faire croire à la présence d’un filet décoratif sur la céramique.",
+            "Dans les zones sombres, de petits points peuvent provenir du bruit numérique ou de la texture du matériau. Examinez une deuxième photo prise sous un angle légèrement différent. Un motif qui suit la surface incite à la prudence au moment de lisser l’image. Si toute la surface évoque du plastique après réduction du bruit, restituez une partie des détails et contrôlez à nouveau la photo à sa taille de diffusion.",
+            "Un simple essai permet de distinguer un défaut de mise au point d’un problème de taille d’affichage. Examinez le décor sur l’original puis sur l’image réduite. Si le motif est clair sur la grande photo et disparaît uniquement en miniature, préparez un gros plan consacré à ce détail. Si le motif n’a jamais été lisible dans les deux fichiers, une nouvelle prise de vue avec la mise au point sur le décor sera plus utile qu’une succession d’accentuations."
+          ]
+        },
+        {
+          "heading": "Exporter un JPEG pour un catalogue en ligne",
+          "paragraphs": [
+            "Consultez les dimensions demandées par le site où vous souhaitez publier la photo. Pour cet exercice, imaginons une fiche avec une image carrée de 1 200 × 1 200 pixels. Vous pouvez ramener chaque côté de votre copie de 3 000 × 3 000 à 40 % de sa longueur. Le nombre de pixels passe de 9 millions à 1,44 million. Le poids du fichier en octets ne diminue pas nécessairement dans les mêmes proportions, car le codage et la complexité de l’image jouent aussi un rôle.",
+            "Créez deux fichiers JPEG à partir de la même copie de travail, avec les mêmes dimensions et deux niveaux de qualité différents. Notez le poids de chaque fichier. Ouvrez les deux images à leur taille de diffusion, puis agrandissez les zones comportant des diagonales, des petites lettres et des transitions douces entre les couleurs. Cherchez des blocs dans le fond, des bavures autour des lettres ou des ruptures brusques dans les dégradés. Parmi les fichiers qui préservent les informations essentielles, choisissez le plus léger.",
+            "Une valeur de qualité dans une application peut avoir un sens différent dans une autre. Gardez le nom du logiciel, les dimensions en pixels et le réglage d’export avec un exemple validé. Si vous devez produire un fichier plus léger, repartez de la copie de travail. La modification et l’enregistrement répétés d’un JPEG déjà compressé peuvent ajouter des défauts visibles, notamment près des petits détails très contrastés."
+          ]
+        },
+        {
+          "heading": "Relire la série avec les yeux du client",
+          "paragraphs": [
+            "Disposez les trois images dans l’ordre où le visiteur les découvrira. Demandez-vous ce que chaque photo permet de comprendre sans lire la description. Invitez une autre personne à montrer la partie brillante, à situer l’anse et à décrire le motif près du pied. Si les deux dernières questions posent problème, améliorez la vue chargée de montrer ce détail. Le reste de la série peut rester en l’état.",
+            "Si le site propose une prévisualisation, téléchargez la version qu’il présente réellement. Comparez son cadrage avec celui du fichier envoyé. La vignette peut rogner les côtés de l’image à l’écran alors que le fichier d’origine est complet. Si l’anse disparaît uniquement sur cette vignette, augmentez la marge autour du produit ou adaptez le réglage d’affichage de la fiche. Renforcer la netteté ne corrigera pas ce défaut de cadrage.",
+            "Enfin, nommez les photos selon leur fonction, par exemple tasse-ivoire-principale, tasse-ivoire-portrait et tasse-ivoire-email. Conservez une note expliquant le choix de chaque version. À l’arrivée d’une nouvelle couleur, vous pourrez reprendre les mêmes angles et les mêmes contrôles tout en évaluant cette teinte séparément. Des vues cohérentes aident le client à reconnaître les véritables différences entre les produits."
+          ]
+        },
+        {
+          "heading": "Références techniques et portée de l’exemple",
+          "paragraphs": [
+            "L’aide de Google Photos sur la retouche sous Android présente le recadrage, la lumière, la comparaison et la sauvegarde de copies. Le guide des couleurs de Lightroom mobile d’Adobe explique le choix d’une zone neutre. La documentation d’Adobe Camera Raw décrit l’histogramme et la perte de détails aux limites de la gamme tonale. Celle de Photoshop sur la taille des images distingue dimensions en pixels et rééchantillonnage. Les noms des menus varient selon la version et l’appareil. La tasse, les mesures et les comparaisons constituent un exercice autonome."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Conservez le cliché original et déterminez les parties du produit qui doivent rester visibles.",
+        "Comparez la couleur, la forme et les détails de la surface avec l’objet avant l’export.",
+        "Examinez le résultat téléchargé à sa taille de diffusion et vérifiez que le fichier envoyé correspond à la version retenue."
+      ],
+      "wordCount": 2256,
+      "readingMinutes": 11,
+      "terms": [
+        "retouche photo sur mobile",
+        "format de catalogue",
+        "balance des blancs",
+        "export JPEG",
+        "netteté de l’image",
+        "correction de perspective"
+      ]
+    },
+    "es": {
+      "title": "Cómo editar fotos de productos en el móvil y conservar el color y la forma",
+      "category": "Fotografía de productos",
+      "summary": "Aprende a recortar una imagen, ajustar la luz, comprobar el color y exportar un JPEG en el móvil al preparar tres vistas de una taza para un catálogo.",
+      "sections": [
+        {
+          "heading": "Cuando una taza blanca pierde el asa",
+          "paragraphs": [
+            "Imagina dos fotografías de la misma taza. A pantalla completa, la primera parece luminosa y tiene un fondo casi blanco. Al reducirla al tamaño de una tarjeta de producto, el borde exterior del asa se confunde con el fondo. En la segunda foto, el lado derecho de la taza es algo más oscuro. Aún se distinguen la curva del asa y el espacio que la separa del cuerpo de la taza. Para quien intenta imaginar cómo se sujeta la taza, la segunda imagen ofrece una respuesta más clara.",
+            "Usa esta comparación para definir el propósito de la edición. Supongamos que necesitas una imagen principal cuadrada, una vista vertical para contar el proceso de fabricación y un primer plano de la textura del esmalte. Una sola foto puede servir para las tres si contiene suficientes detalles. Cada imagen cumple una función distinta. La principal muestra la forma completa, la vertical deja espacio para el contexto y el primer plano permite examinar la superficie.",
+            "Antes de mover ningún control, escribe una pregunta para cada vista. ¿Se aprecia todo el ancho del asa? ¿Dónde termina el acabado brillante y empieza la parte sin esmaltar? ¿Es igual el color del borde al de la base? Estas preguntas te dan un criterio concreto para decidir cuándo dejar de editar. También sirven para orientar a la persona a la que pidas una segunda opinión."
+          ]
+        },
+        {
+          "heading": "Examinar el archivo original antes de editar",
+          "paragraphs": [
+            "Abre el archivo de cámara más cercano a la captura original. Si tienes varias copias, consulta sus dimensiones en píxeles y examina el mismo detalle en cada una. Es posible que una aplicación de mensajería haya reducido la foto al enviarla. Una copia que parece nítida al ocupar una pantalla pequeña puede haber perdido las líneas finas que necesitas para el primer plano. Amplía el relieve de la cerámica o las letras de la base y compara lo que conserva cada archivo.",
+            "Crea una copia de trabajo y guarda un original intacto. Algunas aplicaciones permiten deshacer los cambios mientras conservan el historial de edición. Lo que puedes recuperar depende del programa y de cómo hayas guardado la imagen. Una copia aparte resulta útil para probar otra composición sin depender del historial de un solo dispositivo. Comprueba que puedes volver a abrir el original antes de continuar.",
+            "Busca tres problemas más fáciles de resolver al hacer la foto. La cámara puede haber enfocado la tela que está detrás de la taza. El reflejo de la ventana puede ocultar el dibujo. Parte del asa puede quedar fuera del encuadre. Si alguno de estos problemas esconde una característica importante, repite la toma cambiando una sola condición. Por ejemplo, gira la taza un poco hasta desplazar el reflejo y comprueba si aún se reconoce el asa desde el nuevo ángulo."
+          ]
+        },
+        {
+          "heading": "Enderezar la foto sin deformar las proporciones",
+          "paragraphs": [
+            "Elige una referencia que estuviera nivelada en la escena. El borde frontal de un estante horizontal te ayudará a evaluar la inclinación del móvil si estás frente al estante. Los lados de una mesa que se alejan del observador parecen converger por efecto de la perspectiva. Forzar esos lados hasta que queden paralelos puede hacer que la boca de la taza parezca demasiado ancha. Usa la cuadrícula de la herramienta de recorte para ver qué cambia al girar ligeramente la foto.",
+            "Compara el ancho del borde superior, la altura del cuerpo y la forma del hueco del asa antes y después de la corrección. El borde circular de una taza parece una elipse al mirarlo desde arriba en ángulo. Convertir esa elipse en un círculo perfecto puede dar una idea equivocada del punto de vista. Si el catálogo requiere una vista cenital, toma otra fotografía con la cámara situada directamente encima del objeto.",
+            "La corrección de perspectiva puede recortar los bordes de la imagen. Termina ese paso antes de fijar el encuadre definitivo. Si has enderezado la foto pero el pie de la taza casi toca el límite inferior, reduce la corrección y compara el resultado con el original. Una pequeña inclinación del fondo suele ser más fácil de aceptar que la pérdida de una parte del objeto que interesa al comprador."
+          ]
+        },
+        {
+          "heading": "Calcular un recorte cuadrado y otro de cuatro por cinco",
+          "paragraphs": [
+            "Supongamos que la foto vertical original mide 3.000 × 4.000 píxeles. Para obtener el mayor cuadrado posible sin ampliar el campo de la imagen, el lado más corto marca el límite. El resultado es un área de 3.000 × 3.000 píxeles. Puedes repartir los 1.000 píxeles de altura sobrantes quitando 500 arriba y 500 abajo. También podrías quitar 700 arriba y 300 abajo si la posición de la taza lo aconseja. Las dimensiones coinciden, aunque las dos composiciones son distintas.",
+            "Para una vista vertical con una relación entre ancho y alto de cuatro a cinco, conserva el ancho completo de 3.000 píxeles. La altura será de 3.000 × 5 ÷ 4 = 3.750 píxeles. Ahora solo necesitas eliminar 250 píxeles de altura. Fíjate en dónde quedan el asa y la sombra en ambas versiones. Si vas a colocar texto encima de la taza en la vista vertical, conserva el espacio superior recortando abajo, siempre que la base siga entera.",
+            "Crear la versión vertical a partir de la cuadrada tiene un coste. Con una altura máxima de 3.000 píxeles, el ancho se reduce a 2.400 píxeles. Obtienes 7,2 millones de píxeles frente a los 11,25 millones de la vista vertical extraída directamente del original. Ambas pueden bastar para la pantalla de destino, pero la primera ya no puede recuperar la parte superior de la mesa que recortaste antes. Prepara cada proporción a partir de una copia que aún contenga toda la escena."
+          ]
+        },
+        {
+          "heading": "Interpretar la luz sobre una superficie brillante",
+          "paragraphs": [
+            "Observa tres lugares de la imagen, el lado de la taza orientado hacia la ventana, el lado en sombra y el punto donde la base toca la mesa. Ajusta el brillo general poco a poco hasta que el cuerpo de la taza se vea bien. Comprueba entonces si todavía distingues el extremo del asa del fondo. Si dos áreas antes separadas se funden en una mancha blanca, reduce el ajuste e intenta trabajar por separado sobre las zonas más luminosas.",
+            "Si el editor ofrece un histograma, su parte izquierda representa los tonos oscuros y la derecha los claros. Una taza blanca delante de una pared blanca puede concentrar muchos píxeles en la derecha de manera natural. El gráfico no tiene por qué ser simétrico. Utiliza el indicador de recorte de las altas luces, si está disponible, para localizar las zonas que pierden detalle. Un reflejo pequeño de una lámpara puede quedar muy brillante. Un dibujo que desaparece en todo un costado de la taza merece más atención.",
+            "Prueba a bajar las altas luces en la copia de trabajo. Si reaparecen las vetas finas del esmalte, comprueba que aún se parezcan a la superficie real. Si el archivo disponible solo contiene una zona uniforme sin textura, oscurecerla quizá produzca una mancha gris. Para mostrar un dibujo oculto por un reflejo, cambia la dirección de la luz o mueve la cámara y toma otra foto. Conserva algo de sombra en el punto de apoyo para que sea fácil situar la base."
+          ]
+        },
+        {
+          "heading": "Elegir una referencia de color fiable",
+          "paragraphs": [
+            "El blanco del papel de embalaje, el de una tela y el de la cerámica pueden ser diferentes. Una taza de color marfil puede parecer blanca si eliges su superficie como referencia neutra. Si tienes una carta de gris neutro diseñada para fotografía, haz una toma de referencia con la carta bajo la misma luz que el producto. Elige una zona sin reflejos como punto de partida para el balance de blancos. Después compara el resultado con el objeto real.",
+            "Supongamos que hiciste la foto junto a una ventana mientras seguía encendida una lámpara de luz cálida. El borde izquierdo de la taza parece más azul y el lado derecho más amarillo. Un único cambio de temperatura de color para toda la imagen puede mejorar un lado y empeorar el otro. Haz una prueba con la lámpara apagada. Examina ambos lados en la nueva foto antes de intentar una serie de correcciones locales complejas.",
+            "Revisa también los ajustes de la pantalla. Un modo que aporte calidez a la visualización puede influir en tu percepción del color. Compara dos versiones en la misma pantalla con el mismo brillo y mantén el modo de visualización durante toda la prueba. Después observa el archivo exportado en un segundo dispositivo si lo tienes. Las diferencias entre pantallas siguen siendo posibles. Para variantes muy parecidas, indica el nombre de cada tono e incluye una foto de los productos juntos bajo la misma luz."
+          ]
+        },
+        {
+          "heading": "Decidir cuánta nitidez conviene añadir",
+          "paragraphs": [
+            "Amplía la foto hasta que un píxel de la imagen corresponda a un píxel de la pantalla si la aplicación ofrece esa vista. Examina el borde oscuro de la taza y las letras pequeñas de la marca del fabricante. Aumenta la nitidez de forma gradual y vuelve al ajuste inicial para comparar. Si aparece una línea blanca estrecha alrededor de las letras o los contornos se ven dobles, reduce el efecto. Esa línea podría hacer pensar al comprador que la cerámica lleva un ribete decorativo.",
+            "En las zonas oscuras, los puntos finos pueden proceder del ruido de la imagen o de la textura del material. Revisa una segunda toma que muestre la misma zona desde un ángulo ligeramente distinto. Un dibujo que sigue la forma de la superficie invita a actuar con cuidado al suavizar la imagen. Si la reducción de ruido deja toda la superficie con aspecto de plástico, recupera parte del detalle y vuelve a comprobarla al tamaño real de visualización.",
+            "Una prueba sencilla permite distinguir un problema de enfoque de otro relacionado con el tamaño de la imagen. Observa el dibujo en la foto original y en la reducida. Si se aprecia bien en la grande y desaparece solo en la miniatura, prepara un primer plano específico para el dibujo. Si nunca llegó a verse bien en ninguno de los archivos, una nueva foto enfocada en el motivo resultará más útil que aumentar la nitidez una y otra vez."
+          ]
+        },
+        {
+          "heading": "Exportar un JPEG para un catálogo en línea",
+          "paragraphs": [
+            "Consulta los requisitos de imagen del lugar donde vayas a publicar la foto. Como ejercicio, imagina una tarjeta que admita un cuadrado de 1.200 × 1.200 píxeles. Puedes reducir cada lado de la copia de 3.000 × 3.000 al 40 % de su longitud. La cantidad de píxeles baja de 9 millones a 1,44 millones. El tamaño del archivo en bytes puede variar en otra proporción porque también influyen el método de codificación y la complejidad de la imagen.",
+            "Crea dos archivos JPEG desde la misma copia de trabajo con dimensiones idénticas y niveles de calidad diferentes. Anota el tamaño de ambos. Ábrelos al tamaño previsto para su uso y amplía después las zonas con líneas diagonales, letras pequeñas y transiciones suaves entre colores. Busca bloques en el fondo, manchas alrededor de las letras o saltos bruscos de color donde debería haber un degradado. Entre los archivos que conservan la información esencial, elige el más ligero.",
+            "Un valor de calidad en una aplicación puede significar algo distinto en otra. Guarda el nombre del programa, las dimensiones en píxeles y el ajuste de exportación junto a un ejemplo aprobado. Si necesitas un archivo más pequeño, vuelve a la copia de trabajo. Editar y guardar repetidamente un JPEG ya comprimido puede añadir defectos visibles, sobre todo en pequeños detalles de alto contraste."
+          ]
+        },
+        {
+          "heading": "Una última revisión desde la perspectiva del comprador",
+          "paragraphs": [
+            "Ordena las tres imágenes tal como las verá el visitante. Piensa qué información aporta cada una sin abrir la descripción. Pide a otra persona que señale la parte brillante, indique a qué lado está el asa y describa el motivo próximo a la base. Si le cuesta responder a las dos últimas preguntas, mejora la vista encargada de mostrar ese detalle. Es posible que puedas mantener el resto de la serie sin cambios.",
+            "Si existe una vista previa, descarga la versión que muestra realmente la plataforma. Compara su encuadre con el archivo enviado. Una tarjeta puede cortar los lados de una foto en pantalla aunque el archivo original esté completo. Si el asa desaparece solo en la tarjeta, ajusta la distancia entre el producto y el borde o cambia la configuración de visualización de la tarjeta. Aumentar la nitidez de la foto no resolverá ese problema de encuadre.",
+            "Por último, asigna a cada imagen un nombre que indique su función, por ejemplo taza-marfil-principal, taza-marfil-vertical y taza-marfil-esmalte. Guarda una nota breve sobre el motivo de cada elección. Cuando llegue otro color, podrás repetir los ángulos y las comprobaciones y evaluar ese tono por separado. Unas fotografías coherentes ayudan al comprador a reconocer las diferencias reales entre los productos."
+          ]
+        },
+        {
+          "heading": "Referencias técnicas y alcance del ejemplo",
+          "paragraphs": [
+            "La ayuda de Google Fotos para editar imágenes en Android explica el recorte, la luz, la comparación y el guardado de copias. La guía de color de Adobe Lightroom para móviles describe cómo seleccionar una zona neutra. La documentación de Adobe Camera Raw explica el histograma y la pérdida de detalle en los límites del rango tonal. La de Photoshop sobre tamaño de imagen distingue las dimensiones en píxeles del remuestreo. Los nombres de los menús varían según el dispositivo y la versión. La taza, las medidas y las comparaciones constituyen un ejercicio práctico."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Guarda la foto original y decide qué partes del producto deben quedar a la vista.",
+        "Compara el color, la forma y los detalles de la superficie con el objeto antes de exportar.",
+        "Revisa la descarga al tamaño de publicación y comprueba que envías la versión aprobada."
+      ],
+      "wordCount": 2284,
+      "readingMinutes": 11,
+      "terms": [
+        "edición de fotos en móvil",
+        "formato de catálogo",
+        "balance de blancos",
+        "exportación JPEG",
+        "nitidez de imagen",
+        "corrección de perspectiva"
+      ]
+    }
+  }
+}
