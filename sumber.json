@@ -232,6 +232,34 @@
           "https://www.iana.org/time-zones"
         ]
       ]
+    },
+    {
+      "id": [
+        65001,
+        66500
+      ],
+      "sources": [
+        [
+          "The Metropolitan Museum of Art, Open Access, CC0. Public-domain collection metadata only. Object IDs and accession numbers in text. All dimensional models, comparisons and practice examples by the editors.",
+          "https://github.com/metmuseum/openaccess",
+          "https://www.metmuseum.org/art/collection",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        66501,
+        68000
+      ],
+      "sources": [
+        [
+          "The Metropolitan Museum of Art, Open Access, CC0. Public-domain collection metadata only. Object IDs and accession numbers in text. All dimensional models, comparisons and practice examples by the editors.",
+          "https://github.com/metmuseum/openaccess",
+          "https://www.metmuseum.org/art/collection",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
     }
   ]
 }
