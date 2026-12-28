@@ -154,6 +154,24 @@
           "https://science.nasa.gov/solar-system/asteroids/facts/"
         ]
       ]
+    },
+    {
+      "id": [
+        56001,
+        59000
+      ],
+      "sources": [
+        [
+          "Lichess, Chess opening names, English catalogue designations, ECO, and published move sequences. CC0 1.0. Revision 48a8c0e733facfdc9a3723fe882e51ec28014074.",
+          "https://github.com/lichess-org/chess-openings/tree/48a8c0e733facfdc9a3723fe882e51ec28014074",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Positions and legal moves verified offline with python-chess. Editorial continuations calculated with Stockfish 17.1, two lines, 95000 nodes per initial position, at most six plies shown.",
+          "https://python-chess.readthedocs.io/en/latest/core.html",
+          "https://stockfishchess.org/"
+        ]
+      ]
     }
   ]
 }
