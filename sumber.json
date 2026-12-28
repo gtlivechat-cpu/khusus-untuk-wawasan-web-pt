@@ -172,6 +172,29 @@
           "https://stockfishchess.org/"
         ]
       ]
+    },
+    {
+      "id": [
+        59001,
+        62000
+      ],
+      "sources": [
+        [
+          "GeoNames, cities15000. Selected place names, reference coordinates and zone identifiers, CC BY 4.0. Pairing, calculations and editorial examples by the editors.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database, 2026c, calendar examples calculated for 2026.",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/tzdb/theory.html"
+        ],
+        [
+          "GeographicLib 2.1, inverse and direct geodesic problems on the WGS84 ellipsoid.",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html",
+          "https://geographiclib.sourceforge.io/html/python/code.html"
+        ]
+      ]
     }
   ]
 }
