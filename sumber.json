@@ -1,6 +1,6 @@
 {
   "volume": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
@@ -105,6 +105,27 @@
         [
           "IANA Time Zone Database",
           "https://www.iana.org/time-zones"
+        ]
+      ]
+    },
+    {
+      "id": [
+        50001,
+        53000
+      ],
+      "sources": [
+        [
+          "GeoNames, allCountries and cities15000. MT, PK, WGS84, elevation and DEM. Selection and derived geographic calculations, CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "NASA Glenn Research Center. Earth Atmosphere Model, Metric Units. Troposphere.",
+          "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html"
+        ],
+        [
+          "U.S. Naval Observatory. Rise, Set, and Twilight Definitions.",
+          "https://aa.usno.navy.mil/faq/RST_defs"
         ]
       ]
     }
