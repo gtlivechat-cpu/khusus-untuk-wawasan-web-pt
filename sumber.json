@@ -260,6 +260,97 @@
           "https://creativecommons.org/publicdomain/zero/1.0/"
         ]
       ]
+    },
+    {
+      "id": [
+        68001,
+        68500
+      ],
+      "sources": [
+        [
+          "USDA Agricultural Research Service, FoodData Central, SR Legacy (April 2018). CC0. FDC and NDB identifiers are provided with each calculation. Cup weights come from food_portion and nutrient values from food_nutrient.",
+          "https://fdc.nal.usda.gov/download-datasets",
+          "https://fdc.nal.usda.gov/data-documentation",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        68501,
+        69000
+      ],
+      "sources": [
+        [
+          "Unicode Emoji 16.0 and CLDR 46/46.1. Display characters and short labels, copyright © 1991–2024 Unicode, Inc. Unicode License v3. Original local examples and calculations.",
+          "https://www.unicode.org/Public/emoji/16.0/emoji-test.txt",
+          "https://cldr.unicode.org/index/annotations",
+          "https://unicode.org/reports/tr51/",
+          "https://www.unicode.org/reports/tr29/",
+          "https://www.unicode.org/license.txt"
+        ],
+        [
+          "UNICODE LICENSE V3\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright © 2001–2026 Unicode, Inc.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR\nSOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE\nTERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT\nDOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of data files and any associated documentation (the \"Data Files\") or\nsoftware and any associated documentation (the \"Software\") to deal in the\nData Files or Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, and/or sell\ncopies of the Data Files or Software, and to permit persons to whom the\nData Files or Software are furnished to do so, provided that either (a)\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nassociated Documentation.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY\nKIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF\nTHIRD PARTY RIGHTS.\n\nIN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE\nBE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,\nOR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,\nWHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,\nARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA\nFILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or other\ndealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\nSPDX-License-Identifier: Unicode-3.0\n\n----------------------------------------------------------------------\n\nAdditional Licenses\n\nThis section contains software notices and/or additional terms for\nlicensed components included within the CLDR repository.\n\n----------------------------------------------------------------------\n\nUnicode Technical Standard #35, Unicode Common Locale Data & Rules (CLDR)\nmade available in this repository is protected by copyright, and\npermission must be obtained from Unicode, Inc. prior to any\nreproduction, modification, or other use not permitted by the Unicode\nTerms of Use <https://www.unicode.org/copyright.html>. Specifically, you\nmay make copies of this publication and may annotate and translate it\nsolely for personal or internal business purposes and not for public\ndistribution, provided that any such permitted copies and modifications\nfully reproduce all copyright and other legal notices contained in the\noriginal. You may not make copies of or modifications to this\npublication for public distribution, or incorporate it in whole or in\npart into any product or publication without the express written\npermission of Unicode. Notwithstanding the foregoing, you may within\nthis repository provide comments and propose changes to this standard\nand may make copies/forks solely for such purposes provided that you\nreproduce this copyright notice and these terms of use in any such\ncopy/fork.",
+          "https://www.unicode.org/license.txt"
+        ]
+      ]
+    },
+    {
+      "id": [
+        69001,
+        70500
+      ],
+      "sources": [
+        [
+          "GeoNames, allCountries (FLLS) and cities15000, digital elevation model (DEM) and map records under CC BY 4.0. Selection, distance and map calculations by the editors. Identifiers and dates in each entry.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Climatic Research Unit, University of East Anglia. CRU TS 4.09, 1991–2020. Monthly pre, wet, tmp. Harris et al. (2020), doi:10.1038/s41597-020-0453-3. The derived climate data in the referenced records are made available in full in this volume under ODbL v1.0.",
+          "https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.09/",
+          "https://opendatacommons.org/licenses/odbl/1-0/"
+        ],
+        [
+          "GeographicLib, WGS84 geodesic calculations. Web Mercator XYZ map tile convention, no tiles downloaded.",
+          "https://geographiclib.sourceforge.io/html/python/",
+          "https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames"
+        ]
+      ]
+    },
+    {
+      "id": [
+        70501,
+        71000
+      ],
+      "sources": [
+        [
+          "NASA, Meteorite Landings, v2 (2016), via Kaggle, CC0. Historical records from The Meteoritical Society. Subset checked against a second copy and filtered by name, year, location, mass and class. Comparison set is the 500 entries in this series.",
+          "https://www.kaggle.com/datasets/nasa/meteorite-landings",
+          "https://catalog.data.gov/dataset/meteorite-landings",
+          "https://github.com/freeCodeCamp/ProjectReferenceData/blob/master/meteorite-strike-data.json"
+        ],
+        [
+          "NASA Science, Meteors and Meteorites, and Natural History Museum, London, Types of meteorites.",
+          "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+          "https://www.nhm.ac.uk/discover/types-of-meteorites.html"
+        ],
+        [
+          "R. L. Korotev, Washington University in St. Louis. Ordinary chondrites and typical proportions of iron-nickel metal.",
+          "https://sites.wustl.edu/meteoritesite/items/metal-iron-nickel/",
+          "https://sites.wustl.edu/meteoritesite/items/ordinary-chondrites/"
+        ],
+        [
+          "Thermal metamorphism and petrologic type. E. R. D. Scott et al. (1986), F. Wlotzka (2005), Zhang et al. (2021).",
+          "https://doi.org/10.1029/JB091iB13p0E115",
+          "https://doi.org/10.1111/j.1945-5100.2005.tb00138.x",
+          "https://doi.org/10.1007/s11631-021-00476-0"
+        ],
+        [
+          "GeographicLib, inverse geodesic on WGS84.",
+          "https://geographiclib.sourceforge.io/html/python/"
+        ]
+      ]
     }
   ]
 }
