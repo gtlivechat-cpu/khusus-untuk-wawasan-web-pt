@@ -411,6 +411,25 @@
           "https://creativecommons.org/licenses/by/3.0/"
         ]
       ]
+    },
+    {
+      "id": [
+        74001,
+        75000
+      ],
+      "sources": [
+        [
+          "GeoNames allCountries (ISL), cities15000 and WGS84 coordinates. CC BY 4.0. Gazetteer identifiers in the text. The selected names, comparisons, measurements, map and scale examples are derived from these records.",
+          "https://download.geonames.org/export/dump/",
+          "https://www.geonames.org/export/codes.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "GeographicLib. Distances on the WGS84 ellipsoid and comparison with a fixed-radius sphere.",
+          "https://geographiclib.sourceforge.io/html/python/",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html"
+        ]
+      ]
     }
   ]
 }
