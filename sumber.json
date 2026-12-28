@@ -195,6 +195,43 @@
           "https://geographiclib.sourceforge.io/html/python/code.html"
         ]
       ]
+    },
+    {
+      "id": [
+        62001,
+        65000
+      ],
+      "sources": [
+        [
+          "US Naval Observatory, primary phases of the Moon 2027 and definitions of twilight.",
+          "https://aa.usno.navy.mil/api/moon/phases/year?year=2027",
+          "https://aa.usno.navy.mil/faq/RST_defs",
+          "https://aa.usno.navy.mil/faq/moon_phases"
+        ],
+        [
+          "NASA JPL Solar System Dynamics, DE440s ephemeris and mean radius of the Moon.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://ssd.jpl.nasa.gov/sats/phys_par/"
+        ],
+        [
+          "Skyfield 1.55, apparent positions for WGS84. PyEphem 4.2.1, sunset, twilight and position checks.",
+          "https://rhodesmill.org/skyfield/positions.html",
+          "https://rhodesmill.org/pyephem/quick.html"
+        ],
+        [
+          "NASA Science, Moon Phases.",
+          "https://science.nasa.gov/moon/moon-phases/"
+        ],
+        [
+          "GeoNames cities15000, CC BY 4.0. Place names, coordinates and zones used to calculate local sky directions and times.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database, 2026c.",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
     }
   ]
 }
