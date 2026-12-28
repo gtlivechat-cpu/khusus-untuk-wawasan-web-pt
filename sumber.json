@@ -128,6 +128,32 @@
           "https://aa.usno.navy.mil/faq/RST_defs"
         ]
       ]
+    },
+    {
+      "id": [
+        53001,
+        56000
+      ],
+      "sources": [
+        [
+          "NASA JPL Solar System Dynamics. Small-Body Database Query, main-belt asteroids, JD 2461200.5 TDB. Physical parameters, orbits and identifiers. Calculations by the editors.",
+          "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html",
+          "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html"
+        ],
+        [
+          "JPL CNEOS, Asteroid Size Estimator. Absolute magnitude and geometric albedo.",
+          "https://cneos.jpl.nasa.gov/tools/ast_size_est.html"
+        ],
+        [
+          "JPL, Astrodynamic Parameters. Astronomical unit, light time and Julian year.",
+          "https://ssd.jpl.nasa.gov/astro_par.html"
+        ],
+        [
+          "NASA Science. Orbits and Kepler’s laws.",
+          "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+          "https://science.nasa.gov/solar-system/asteroids/facts/"
+        ]
+      ]
     }
   ]
 }
