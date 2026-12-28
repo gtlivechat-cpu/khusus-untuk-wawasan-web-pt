@@ -351,6 +351,66 @@
           "https://geographiclib.sourceforge.io/html/python/"
         ]
       ]
+    },
+    {
+      "id": [
+        71001,
+        71600
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Imaging Equipment, dataset t2v6-g4nf. Snapshot accessed on 28 December 2026. Numbers and codes can be checked with the ENERGY STAR Unique ID shown in each guide. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/t2v6-g4nf",
+          "https://data.energystar.gov/api/views/t2v6-g4nf",
+          "https://data.energystar.gov/resource/t2v6-g4nf.csv"
+        ]
+      ]
+    },
+    {
+      "id": [
+        71601,
+        72050
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Ceiling Fans, dataset 2te3-nmxp. Snapshot accessed on 28 December 2026. Numbers and codes can be checked with the ENERGY STAR Unique ID shown in each guide. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/2te3-nmxp",
+          "https://data.energystar.gov/api/views/2te3-nmxp",
+          "https://data.energystar.gov/resource/2te3-nmxp.csv"
+        ]
+      ]
+    },
+    {
+      "id": [
+        72051,
+        72350
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Uninterruptible Power Supplies, dataset ifxy-2uty. Snapshot accessed on 28 December 2026. Numbers and codes can be checked with the ENERGY STAR Unique ID shown in each guide. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/ifxy-2uty",
+          "https://data.energystar.gov/api/views/ifxy-2uty",
+          "https://data.energystar.gov/resource/ifxy-2uty.csv"
+        ]
+      ]
+    },
+    {
+      "id": [
+        72351,
+        74000
+      ],
+      "sources": [
+        [
+          "Tobias et al., AVONET, AVONET1 BirdLife v7 (2022). DOI 10.6084/m9.figshare.16586228.v7",
+          "https://api.figshare.com/v2/articles/16586228/versions/7",
+          "https://api.datacite.org/dois/10.6084/m9.figshare.16586228.v7",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List 15.2 (2026), Multiling IOC 15.2.xlsx. DOI 10.14344/IOC.ML.15.2",
+          "https://creativecommons.org/licenses/by/3.0/"
+        ]
+      ]
     }
   ]
 }
